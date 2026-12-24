@@ -3,7 +3,7 @@ APP_NAME = "DevOps Collaboration Lab"
 VERSION = "1.0.0"
 
 def get_welcome_message():
-    return "Welcome to our team project!"
+    return "Welcome from Student A!"
 
 def get_name():
     return "Miyabi BBBBBB"
