@@ -5,5 +5,9 @@ VERSION = "1.0.0"
 def get_welcome_message():
     return "Welcome to our team project!"
 
+def get_name():
+    return "Miyabi BBBBBB"
+    
+
 if __name__ == "__main__":
     print(f"{APP_NAME} v{VERSION}: {get_welcome_message()}")
